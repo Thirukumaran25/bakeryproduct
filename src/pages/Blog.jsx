@@ -1,5 +1,5 @@
-import image1 from '../images/blog1.png'
-import image2 from '../images/blog2.png'
+import image1 from '../images/Blog1.png'
+import image2 from '../images/Blog2.png'
 
 
 const Blog = () => {
